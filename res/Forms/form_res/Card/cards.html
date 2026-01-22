@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta chartset="UTF-8">
+			<meta name="discription">
+				<meta name="keyword" content="HTML">
+					<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+						<title>Get Started:</title>
+	</head>
+	<link rel="stylesheet" src="cards.css">
+	<style>
+		.main-div{
+			border:solid; 
+			text-align:center;
+			display:inline-block;
+			padding:9%;
+			box-shadow: 0px 4px 8px 0px #616161;
+			border-radius:3%;
+			flex:1;
+			align-items:center;
+			}
+
+		.inner-div{ 
+			border: solid;
+			width:auto;
+			padding:2%;
+			}
+		
+		input{
+			 background-color:white;
+			}
+		input:invalid{
+			background: green;
+			}
+		input:valid{
+			background: red;
+			}
+			
+		lable{
+			
+			}
+		
+		footer{
+			display:flex;
+			flex-wrap:wrap;
+			align-content: space-start;
+			
+			}
+	
+	</style>
+	<body id="bd" onload="main()">
+		<div>
+		<h1>Select Card Type:</h1>
+			<lable><strong>GreenDot MoneyPak:</lable><input type="radio">
+				<lable>Amazon:</lable><input type="radio"></strong>
+		</div>
+		
+		<div class="main-div">
+			<h1><strong>Claimer's' Receipt</strong></h1>
+			<div class="inner-div">
+				<div><img src="#" style="width:100px;"></div>
+				<lable><strong>CODE:</strong> <input type="text" value="4" min="1"max="16"></lable></div>
+		</div>
+		
+		
+		<footer>
+			
+			
+		</footer>
+	</body>
+</html>

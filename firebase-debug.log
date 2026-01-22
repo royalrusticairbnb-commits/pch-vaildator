@@ -1,0 +1,162 @@
+[debug] [2026-01-22T17:44:14.592Z] ----------------------------------------------------------------------
+[debug] [2026-01-22T17:44:14.609Z] Command:       /usr/local/bin/firebase /home/kxxm/.cache/firebase/tools/lib/node_modules/firebase-tools/lib/bin/firebase init hosting
+[debug] [2026-01-22T17:44:14.612Z] CLI Version:   15.3.1
+[debug] [2026-01-22T17:44:14.613Z] Platform:      linux
+[debug] [2026-01-22T17:44:14.614Z] Node Version:  v20.18.2
+[debug] [2026-01-22T17:44:14.615Z] Time:          Thu Jan 22 2026 12:44:14 GMT-0500 (Eastern Standard Time)
+[debug] [2026-01-22T17:44:14.617Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /home/kxxm/projects/Pay2.0
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-01-22T17:45:34.499Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-22T17:45:34.505Z] > authorizing via signed-in user (royal.rustic.airbnb@gmail.com)
+[debug] [2026-01-22T17:45:34.530Z] Checked if tokens are valid: true, expires at: 1769107352682
+[debug] [2026-01-22T17:45:34.533Z] Checked if tokens are valid: true, expires at: 1769107352682
+[debug] [2026-01-22T17:45:34.552Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2026-01-22T17:45:35.685Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-01-22T17:45:35.686Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] 
+=== Hosting Setup
+[debug] [2026-01-22T17:45:47.627Z] Checked if tokens are valid: true, expires at: 1769107352682
+[debug] [2026-01-22T17:45:47.628Z] Checked if tokens are valid: true, expires at: 1769107352682
+[debug] [2026-01-22T17:45:47.629Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/pch-validator [none]
+[debug] [2026-01-22T17:45:48.279Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/pch-validator 200
+[debug] [2026-01-22T17:45:48.280Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/pch-validator {"projectId":"pch-validator","projectNumber":"550975270140","displayName":"pch validator","name":"projects/pch-validator","resources":{"hostingSite":"pch-validator"},"state":"ACTIVE","etag":"1_a2f816cc-4d98-47be-ba94-184d67cf5f80"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[info] 
+[info] i  Didn't detect a .git folder. Assuming /home/kxxm/projects/Pay2.0 is the project root. 
+[info] i  Authorizing with GitHub to upload your service account to a GitHub repository's secrets store. 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://github.com/login/oauth/authorize?client_id=89cf50f02ac6aaed3484&state=856621890&redirect_uri=http%3A%2F%2Flocalhost%3A9005&scope=read%3Auser%20repo%20public_repo
+[info] 
+[info] Waiting for authentication...
+[debug] [2026-01-22T17:52:07.362Z] >>> [apiv2][query] POST https://github.com/login/oauth/access_token [none]
+[debug] [2026-01-22T17:52:07.381Z] >>> [apiv2][body] POST https://github.com/login/oauth/access_token [stream]
+[debug] [2026-01-22T17:52:07.969Z] <<< [apiv2][status] POST https://github.com/login/oauth/access_token 200
+[debug] [2026-01-22T17:52:07.971Z] <<< [apiv2][body] POST https://github.com/login/oauth/access_token {"access_token":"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","token_type":"bearer","scope":"read:user,repo"}
+[debug] [2026-01-22T17:52:08.114Z] >>> [apiv2][query] GET https://api.github.com/user [none]
+[debug] [2026-01-22T17:52:09.198Z] <<< [apiv2][status] GET https://api.github.com/user 200
+[debug] [2026-01-22T17:52:09.205Z] <<< [apiv2][body] GET https://api.github.com/user {"login":"royalrusticairbnb-commits","id":256624967,"node_id":"U_kgDOD0vJRw","avatar_url":"https://avatars.githubusercontent.com/u/256624967?v=4","gravatar_id":"","url":"https://api.github.com/users/royalrusticairbnb-commits","html_url":"https://github.com/royalrusticairbnb-commits","followers_url":"https://api.github.com/users/royalrusticairbnb-commits/followers","following_url":"https://api.github.com/users/royalrusticairbnb-commits/following{/other_user}","gists_url":"https://api.github.com/users/royalrusticairbnb-commits/gists{/gist_id}","starred_url":"https://api.github.com/users/royalrusticairbnb-commits/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/royalrusticairbnb-commits/subscriptions","organizations_url":"https://api.github.com/users/royalrusticairbnb-commits/orgs","repos_url":"https://api.github.com/users/royalrusticairbnb-commits/repos","events_url":"https://api.github.com/users/royalrusticairbnb-commits/events{/privacy}","received_events_url":"https://api.github.com/users/royalrusticairbnb-commits/received_events","type":"User","user_view_type":"private","site_admin":false,"name":null,"company":null,"blog":"","location":null,"email":null,"hireable":null,"bio":null,"twitter_username":null,"notification_email":null,"public_repos":0,"public_gists":0,"followers":0,"following":0,"created_at":"2026-01-22T17:51:38Z","updated_at":"2026-01-22T17:51:38Z","private_gists":0,"total_private_repos":0,"owned_private_repos":0,"disk_usage":0,"collaborators":0,"two_factor_authentication":false,"plan":{"name":"free","space":976562499,"collaborators":0,"private_repos":10000}}
+[info] 
+[info] ✔  Success! Logged into GitHub as royalrusticairbnb-commits 
+[info] 
+[debug] [2026-01-22T17:52:48.032Z] >>> [apiv2][query] GET https://api.github.com/repos//actions/secrets/public-key type=owner
+[debug] [2026-01-22T17:52:48.721Z] <<< [apiv2][status] GET https://api.github.com/repos//actions/secrets/public-key 404
+[debug] [2026-01-22T17:52:48.723Z] <<< [apiv2][body] GET https://api.github.com/repos//actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest","status":"404"}
+[info] 
+[info] 
+[error] ⚠  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2026-01-22T17:53:15.184Z] >>> [apiv2][query] GET https://api.github.com/repos/user/repository/actions/secrets/public-key type=owner
+[debug] [2026-01-22T17:53:15.867Z] <<< [apiv2][status] GET https://api.github.com/repos/user/repository/actions/secrets/public-key 404
+[debug] [2026-01-22T17:53:15.868Z] <<< [apiv2][body] GET https://api.github.com/repos/user/repository/actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest/actions/secrets#get-a-repository-public-key","status":"404"}
+[info] 
+[info] 
+[error] ⚠  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2026-01-22T17:56:35.505Z] >>> [apiv2][query] GET https://api.github.com/repos/royalrusticairbnb/pch validator/actions/secrets/public-key type=owner
+[debug] [2026-01-22T17:56:36.130Z] <<< [apiv2][status] GET https://api.github.com/repos/royalrusticairbnb/pch validator/actions/secrets/public-key 404
+[debug] [2026-01-22T17:56:36.131Z] <<< [apiv2][body] GET https://api.github.com/repos/royalrusticairbnb/pch validator/actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest/actions/secrets#get-a-repository-public-key","status":"404"}
+[info] 
+[info] 
+[error] ⚠  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2026-01-22T17:56:46.795Z] >>> [apiv2][query] GET https://api.github.com/repos/royalrusticairbnb/pch-validator/actions/secrets/public-key type=owner
+[debug] [2026-01-22T17:56:47.388Z] <<< [apiv2][status] GET https://api.github.com/repos/royalrusticairbnb/pch-validator/actions/secrets/public-key 404
+[debug] [2026-01-22T17:56:47.390Z] <<< [apiv2][body] GET https://api.github.com/repos/royalrusticairbnb/pch-validator/actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest/actions/secrets#get-a-repository-public-key","status":"404"}
+[info] 
+[info] 
+[error] ⚠  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2026-01-22T18:01:17.636Z] >>> [apiv2][query] GET https://api.github.com/repos/royalrusticairbnb/pch-validator/actions/secrets/public-key type=owner
+[debug] [2026-01-22T18:01:18.229Z] <<< [apiv2][status] GET https://api.github.com/repos/royalrusticairbnb/pch-validator/actions/secrets/public-key 404
+[debug] [2026-01-22T18:01:18.230Z] <<< [apiv2][body] GET https://api.github.com/repos/royalrusticairbnb/pch-validator/actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest/actions/secrets#get-a-repository-public-key","status":"404"}
+[info] 
+[info] 
+[error] ⚠  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2026-01-22T18:07:09.051Z] >>> [apiv2][query] GET https://api.github.com/repos/royalrusticairbnb/pch-validator/actions/secrets/public-key type=owner
+[debug] [2026-01-22T18:07:10.039Z] <<< [apiv2][status] GET https://api.github.com/repos/royalrusticairbnb/pch-validator/actions/secrets/public-key 404
+[debug] [2026-01-22T18:07:10.040Z] <<< [apiv2][body] GET https://api.github.com/repos/royalrusticairbnb/pch-validator/actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest/actions/secrets#get-a-repository-public-key","status":"404"}
+[info] 
+[info] 
+[error] ⚠  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2026-01-22T18:07:30.505Z] >>> [apiv2][query] GET https://api.github.com/repos/royalrusticairbnb-commits/pch-validator/actions/secrets/public-key type=owner
+[debug] [2026-01-22T18:07:31.141Z] <<< [apiv2][status] GET https://api.github.com/repos/royalrusticairbnb-commits/pch-validator/actions/secrets/public-key 404
+[debug] [2026-01-22T18:07:31.142Z] <<< [apiv2][body] GET https://api.github.com/repos/royalrusticairbnb-commits/pch-validator/actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest/actions/secrets#get-a-repository-public-key","status":"404"}
+[info] 
+[info] 
+[error] ⚠  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2026-01-22T18:12:48.960Z] >>> [apiv2][query] GET https://api.github.com/repos/royalrusticairbnb/pch-vaildator/actions/secrets/public-key type=owner
+[debug] [2026-01-22T18:12:49.907Z] <<< [apiv2][status] GET https://api.github.com/repos/royalrusticairbnb/pch-vaildator/actions/secrets/public-key 404
+[debug] [2026-01-22T18:12:49.909Z] <<< [apiv2][body] GET https://api.github.com/repos/royalrusticairbnb/pch-vaildator/actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest/actions/secrets#get-a-repository-public-key","status":"404"}
+[info] 
+[info] 
+[error] ⚠  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2026-01-22T18:12:57.761Z] >>> [apiv2][query] GET https://api.github.com/repos/royalrusticairbnb/pch-vaildator/actions/secrets/public-key type=owner
+[debug] [2026-01-22T18:12:58.808Z] <<< [apiv2][status] GET https://api.github.com/repos/royalrusticairbnb/pch-vaildator/actions/secrets/public-key 404
+[debug] [2026-01-22T18:12:58.809Z] <<< [apiv2][body] GET https://api.github.com/repos/royalrusticairbnb/pch-vaildator/actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest/actions/secrets#get-a-repository-public-key","status":"404"}
+[info] 
+[info] 
+[error] ⚠  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2026-01-22T18:13:08.937Z] >>> [apiv2][query] GET https://api.github.com/repos/royalrusticairbnb/pchvaildator/actions/secrets/public-key type=owner
+[debug] [2026-01-22T18:13:10.317Z] <<< [apiv2][status] GET https://api.github.com/repos/royalrusticairbnb/pchvaildator/actions/secrets/public-key 404
+[debug] [2026-01-22T18:13:10.318Z] <<< [apiv2][body] GET https://api.github.com/repos/royalrusticairbnb/pchvaildator/actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest/actions/secrets#get-a-repository-public-key","status":"404"}
+[info] 
+[info] 
+[error] ⚠  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 

@@ -1,0 +1,109 @@
+body{
+background-color:#0098F3 ;
+background-attachment; fixed;
+background-repeat:no-repeat;
+background-size: 1%;
+font-family:sans ;
+padding:1em;
+margin-top:none;
+margin-bottom:none;
+display: inline-block;
+
+}
+legend{
+color:#FAA639;
+border-style:;
+border-radius:10px;
+font-stretch: 20px;
+text-align:center;
+}
+.ttl{width:90%; border-radius: 10px;}
+hr{color:#FAA639; border:none;}
+
+fieldset{
+border-style: double;
+border-radius:9px;
+border-color:#FAA639;
+}
+a{
+animation: mymov 3s infinite;
+text-align:center;
+font-weight: bold;
+font-family: monospace;
+font-size:100%;
+border-radius:10px;
+border:solid;
+
+}
+@keyframes mymov{
+50%{color: greenyellow;;
+padding: 20px;
+}
+}
+
+.cir{
+border-radius: 100px;
+border-color: red;
+width: 100%;
+height: 100%;
+
+}
+
+
+.pout{
+
+}
+
+p#para{
+color:white;
+font-weight:bold;
+font-family: "Brush Script MT", cursive;
+font-size:20px;
+border-left:solid #FAA639;
+border-radius:5px;
+background:#0098F3;
+padding:3px;
+
+}
+
+p#para{
+voice-family: male;
+richness:80;
+
+}
+
+#srch{
+padding:9px;
+}
+#srch::placeholder{color:#FAA639; font-weight:bold;}
+
+section{
+
+}
+
+a{
+font-size:22px;
+}
+small.sml{
+font-size:14px;
+line-height:5.0px;
+display:inline-block;
+}
+marquee{
+font-size:13px;
+position:absolute;
+color:#4D4D4D;
+}
+
+div.exp-in{
+width:80%;
+background:white;
+box-shadow: 0px 2px 9px 4px #2A2A2A;
+margin-bottom:25px;
+}
+div.exp{
+text-align:center;
+padding: 10px 20px;
+
+}
+
